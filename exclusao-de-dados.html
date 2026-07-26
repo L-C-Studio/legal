@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exclusão de Dados — PA Publicador</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Instruções de Exclusão de Dados — PA Publicador</h1>
+  <p class="suave">Última atualização: 26 de julho de 2026</p>
+</header>
+
+<p>
+  O <strong>PA Publicador</strong> é uma ferramenta interna executada localmente pelos seus
+  próprios donos. Ela <strong>não possui usuários externos</strong>, não mantém servidores na
+  internet e não guarda dados de terceiros — portanto não existem dados de outras pessoas a
+  serem excluídos.
+</p>
+
+<h2>Quais dados existem, e onde</h2>
+<ul>
+  <li>
+    <strong>Tokens de acesso</strong> das nossas próprias contas (Google/YouTube, Meta,
+    TikTok), cifrados com AES-256-GCM, no computador que executa a ferramenta.
+  </li>
+  <li>
+    <strong>Estatísticas públicas dos nossos próprios vídeos</strong> (visualizações,
+    curtidas, comentários), no mesmo computador.
+  </li>
+</ul>
+<p>Nada disso sai da máquina local.</p>
+
+<h2>Como excluir todos os dados</h2>
+<ol>
+  <li>Encerre a ferramenta.</li>
+  <li>
+    Apague o diretório local de dados, indicado na variável de ambiente
+    <code>PA_DADOS_DIR</code> (por padrão, a pasta <code>dados/</code> dentro da instalação).
+    Isso remove tokens, histórico e estatísticas de forma definitiva.
+  </li>
+  <li>
+    Revogue o acesso do aplicativo em cada plataforma:
+    <ul>
+      <li>
+        <strong>Google / YouTube:</strong>
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">myaccount.google.com/permissions</a>
+      </li>
+      <li>
+        <strong>Facebook / Instagram:</strong> Configurações da Página → Integrações
+        comerciais, ou
+        <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noreferrer">facebook.com/settings?tab=business_tools</a>
+      </li>
+      <li>
+        <strong>TikTok:</strong> Configurações e privacidade → Segurança → Apps conectados
+      </li>
+    </ul>
+  </li>
+</ol>
+<p>
+  A revogação invalida imediatamente os tokens armazenados. Estatísticas que porventura
+  permaneçam são descartadas automaticamente após 36 meses.
+</p>
+
+<h2>Solicitação de exclusão</h2>
+<p>
+  Caso você acredite que algum dado seu tenha sido processado por esta ferramenta, escreva
+  para <code>lc.studio.science@gmail.com</code> com o assunto
+  <em>"Exclusão de dados"</em>. Responderemos em até 30 dias, confirmando a exclusão ou
+  esclarecendo que nenhum dado seu é mantido.
+</p>
+
+<nav class="rodape">
+  <a href="index.html">Início</a>
+  <a href="privacidade.html">Política de Privacidade</a>
+  <a href="termos.html">Termos de Serviço</a>
+</nav>
+</main>
+</body>
+</html>

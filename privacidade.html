@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — PA Publicador</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Política de Privacidade — PA Publicador</h1>
+  <p class="suave">Última atualização: 26 de julho de 2026</p>
+</header>
+
+<p>
+  O <strong>PA Publicador</strong> é uma ferramenta interna, de operador único, executada
+  localmente, que publica vídeos originais produzidos por nós em nossas próprias contas de
+  redes sociais. Não há usuários externos, cadastro, cobrança, anúncios nem coleta de dados
+  de terceiros.
+</p>
+
+<h2>Uso dos Serviços de API do YouTube</h2>
+<p>
+  Esta ferramenta utiliza os <strong>YouTube API Services</strong> (Serviços de API do
+  YouTube) para: (a) enviar vídeos ao nosso próprio canal (<code>videos.insert</code>);
+  (b) consultar o status de processamento e as estatísticas públicas dos nossos próprios
+  vídeos (<code>videos.list</code>). Ao usar a ferramenta, o operador concorda também com os
+  <a href="https://www.youtube.com/t/terms" target="_blank" rel="noreferrer">Termos de Serviço do YouTube</a>
+  e está sujeito à
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Política de Privacidade do Google</a>.
+</p>
+<p>
+  O acesso às contas Google é concedido pelo operador por meio da <strong>tela de
+  consentimento OAuth do Google</strong>, limitado aos escopos ali apresentados, e pode ser
+  revogado a qualquer momento. O uso e a transferência de informações recebidas das APIs do
+  Google por esta ferramenta aderem à
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Política de Dados do Usuário dos Serviços de API do Google</a>,
+  incluindo os requisitos de <strong>Uso Limitado</strong> (Limited Use).
+</p>
+
+<h2>Uso das APIs da Meta (Facebook e Instagram)</h2>
+<p>
+  A ferramenta utiliza a <strong>Graph API</strong> da Meta para publicar Reels na nossa
+  própria Página do Facebook e na nossa própria conta Instagram Business vinculada, e para
+  ler as estatísticas públicas desses mesmos posts. As permissões usadas são
+  <code>pages_manage_posts</code>, <code>pages_read_engagement</code>,
+  <code>pages_show_list</code>, <code>instagram_basic</code>,
+  <code>instagram_content_publish</code>, <code>read_insights</code> e
+  <code>instagram_manage_insights</code> — todas concedidas pelo próprio administrador das
+  contas, exclusivamente sobre conteúdo de nossa autoria.
+</p>
+<p>
+  Não acessamos, armazenamos ou processamos dados de outros usuários, seguidores,
+  espectadores ou de qualquer terceiro.
+</p>
+
+<h2>Uso da API do TikTok</h2>
+<p>
+  A ferramenta envia vídeos de nossa autoria para a nossa própria conta do TikTok
+  (Content Posting API) e lê as estatísticas públicas desses vídeos. Nenhum dado de
+  terceiros é acessado.
+</p>
+
+<h2>Quais dados acessamos e armazenamos</h2>
+<ul>
+  <li>
+    <strong>Credenciais OAuth (tokens)</strong> das nossas próprias contas: armazenadas
+    exclusivamente na nossa máquina local, cifradas com AES-256-GCM. Nunca são transmitidas
+    a terceiros nem registradas em logs.
+  </li>
+  <li>
+    <strong>Estatísticas públicas dos nossos próprios vídeos</strong> (visualizações,
+    curtidas, comentários, compartilhamentos e alcance): armazenadas localmente como
+    histórico de desempenho por até <strong>36 meses</strong>, conforme os termos adicionais
+    das Políticas para Desenvolvedores do YouTube.
+  </li>
+  <li>
+    <strong>Não armazenamos</strong>: texto de comentários, dados de outros canais ou
+    páginas, dados de espectadores/seguidores ou qualquer informação de terceiros.
+  </li>
+</ul>
+
+<h2>Compartilhamento</h2>
+<p>
+  Nenhum dado obtido via APIs é compartilhado, vendido ou transferido a terceiros. Os dados
+  residem apenas no computador que executa a ferramenta. Não há servidores nossos na
+  internet, não há banco de dados remoto e não há analytics de terceiros.
+</p>
+
+<h2>Exclusão de dados e revogação de acesso</h2>
+<ul>
+  <li>
+    Todos os dados armazenados podem ser excluídos a qualquer momento apagando o diretório
+    local de dados da ferramenta. Instruções detalhadas na página
+    <a href="exclusao-de-dados.html">Exclusão de Dados</a>.
+  </li>
+  <li>
+    O acesso às contas <strong>Google/YouTube</strong> pode ser revogado em
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">myaccount.google.com/permissions</a>.
+  </li>
+  <li>
+    O acesso às contas <strong>Meta</strong> pode ser revogado em Configurações da Página →
+    Integrações comerciais, ou em
+    <a href="https://www.facebook.com/settings?tab=business_tools" target="_blank" rel="noreferrer">facebook.com/settings?tab=business_tools</a>.
+  </li>
+  <li>
+    O acesso à conta <strong>TikTok</strong> pode ser revogado em Configurações e
+    privacidade → Segurança → Apps conectados.
+  </li>
+  <li>A revogação invalida imediatamente os tokens armazenados.</li>
+  <li>Estatísticas armazenadas são descartadas automaticamente após 36 meses.</li>
+</ul>
+
+<h2>Contato</h2>
+<p>
+  Dúvidas sobre esta política: <code>lc.studio.science@gmail.com</code>
+</p>
+
+<nav class="rodape">
+  <a href="index.html">Início</a>
+  <a href="termos.html">Termos de Serviço</a>
+  <a href="exclusao-de-dados.html">Exclusão de Dados</a>
+</nav>
+</main>
+</body>
+</html>

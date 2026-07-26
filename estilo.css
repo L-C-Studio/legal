@@ -1,0 +1,58 @@
+/* Páginas legais públicas do PA Publicador — servidas por hospedagem estática
+   (GitHub Pages/Netlify) porque a Meta e o Google exigem URLs PÚBLICAS de
+   Política de Privacidade, Termos e Exclusão de Dados. O painel roda em
+   localhost e não serve para isso.
+
+   Sem dependência externa de propósito: uma folha de estilo de CDN que saia do
+   ar deixaria a página ilegível justamente quando um revisor a abrisse. */
+:root {
+  color-scheme: light dark;
+  --texto: #1a1a1f;
+  --suave: #5b5b6b;
+  --fundo: #ffffff;
+  --superficie: #f6f6f9;
+  --borda: #e2e2ea;
+  --acento: #5B2CE8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --texto: #ececf2;
+    --suave: #a8a8b8;
+    --fundo: #16161c;
+    --superficie: #1f1f28;
+    --borda: #2e2e3a;
+    --acento: #9d7bff;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 32px 20px 64px;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+main { max-width: 46rem; margin: 0 auto; }
+header { border-bottom: 1px solid var(--borda); padding-bottom: 16px; margin-bottom: 28px; }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 6px; }
+h2 { font-size: 1.15rem; margin: 32px 0 10px; }
+p, li { color: var(--texto); }
+.suave { color: var(--suave); font-size: .92rem; margin: 0; }
+a { color: var(--acento); }
+ul, ol { padding-left: 1.3rem; }
+li { margin-bottom: 10px; }
+code {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: .9em;
+}
+nav.rodape {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--borda);
+  font-size: .92rem;
+  color: var(--suave);
+}
+nav.rodape a { margin-right: 14px; }
